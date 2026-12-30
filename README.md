@@ -36,7 +36,6 @@ test -f server/.env || cp server/.env.example server/.env
 | 智谱开放平台 | `ZHIPU_API_KEY` | `LLM_MODEL` 默认 `glm-4-flash-250414`。 |
 | 阿里云百炼 CosyVoice | `DASHSCOPE_API_KEY`、`COSYVOICE_VOICE_ID` | `COSYVOICE_MODEL` 默认 `cosyvoice-v3.5-flash`，需与音色绑定的模型一致。`COSYVOICE_REGION` 默认 `cn-beijing`，也支持 `ap-southeast-1`。`COSYVOICE_WORKSPACE_ID` 用于业务空间专属域名，可留空。 |
 
-API Key 保存在后端环境文件中。提交到 GitHub 时请使用配置模板，实际的 `server/.env` 已列入 Git 忽略规则。[.gitignore](.gitignore)
 
 ### 3. 开始后采
 
