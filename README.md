@@ -2,6 +2,8 @@
 
 当前版本为 `spatius demo v0.1.0`。
 
+文档版本：`readme 2.0`。
+
 Aftertalk 是一个中文语音交互演示。场景设在《后会友期》录制最后一天，最终选择和告别已经结束。你以临时 PD 的身份用普通话提问，许飞数字人会结合节目资料回答。对话由模型模拟生成，角色的记忆范围截至录制当天。
 
 ## 可以体验什么
@@ -13,7 +15,18 @@ Aftertalk 是一个中文语音交互演示。场景设在《后会友期》录�
 
 ## 本地运行
 
-需要 Node.js 22.12+、Python 3.11+ 和支持中文 Web Speech API 的浏览器，建议使用桌面版 Chrome。语音体验依赖麦克风权限、网络连接及以下服务凭据。
+需要 Node.js 22.12+、Python 3.11+ 和支持中文 Web Speech API 的浏览器，建议使用桌面版 Chrome。以下终端命令适用于 macOS / Linux，暂未提供 Windows 原生终端的启动步骤。语音体验依赖麦克风权限、网络连接及以下服务凭据。
+
+### 0. 下载项目
+
+使用 Git 在终端克隆仓库，并进入项目目录：
+
+```bash
+git clone https://github.com/joyeuxgentil0921-alt/spatius-demo.git
+cd spatius-demo
+```
+
+也可在仓库页面选择「Code → Download ZIP」，解压后在终端进入包含 `README.md`、`web/` 和 `server/` 的项目根目录。以下安装和启动命令均在该目录的终端中执行。
 
 ### 1. 安装依赖
 
@@ -27,6 +40,8 @@ test -f server/.env || cp server/.env.example server/.env
 ```
 
 ### 2. 配置服务
+
+每位使用者需要自行准备 Spatius、智谱开放平台和阿里云百炼的服务凭据，以及可用的数字人 ID 和 CosyVoice 音色 ID。仓库不提供共享 API Key；下载源码后，需完成下表中的配置才能进行对话。
 
 编辑 `server/.env`。可从配置模板查看默认值。[server/.env.example](server/.env.example)
 
@@ -47,7 +62,7 @@ bash scripts/dev.sh
 
 1. 点击「开始后采」，允许浏览器访问麦克风。
 2. 用普通话提问，例如「你怎么理解这次告别？」。回答结束后，可以接着问「那过去那些好的日子还算数吗？」。
-3. 点击「许飞」切换数字人声音。点击「结束后采」关闭会话并释放麦克风。再次开始会开启新的采访。
+3. 点击「许飞」静音或恢复声音。点击「结束后采」关闭会话并释放麦克风。再次开始会开启新的采访。
 
 ## 技术实现
 
