@@ -2,8 +2,6 @@
 
 当前版本为 `spatius demo v0.1.0`。
 
-文档版本：`readme 2.0`。
-
 Aftertalk 是一个中文语音交互演示。场景设在《后会友期》录制最后一天，最终选择和告别已经结束。你以临时 PD 的身份用普通话提问，许飞数字人会结合节目资料回答。对话由模型模拟生成，角色的记忆范围截至录制当天。
 
 ## 可以体验什么
@@ -48,7 +46,7 @@ test -f server/.env || cp server/.env.example server/.env
 | 服务 | 需要填写 | 配置说明 |
 | --- | --- | --- |
 | Spatius | `SPATIUS_APP_ID`、`SPATIUS_API_KEY`、`SPATIUS_AVATAR_ID` | Avatar ID 填 Prism 数字人的 UUID。`SPATIUS_REGION` 默认 `cn-beijing`，也支持 `us-west` 和 `ap-northeast`，需与应用区域一致。 |
-| 智谱开放平台 | `ZHIPU_API_KEY` | `LLM_MODEL` 默认 `glm-4-flash-250414`。 |
+| 智谱开放平台 | `ZHIPU_API_KEY` | `LLM_MODEL` 默认 `GLM-5.3-Flash`。 |
 | 阿里云百炼 CosyVoice | `DASHSCOPE_API_KEY`、`COSYVOICE_VOICE_ID` | `COSYVOICE_MODEL` 默认 `cosyvoice-v3.5-flash`，需与音色绑定的模型一致。`COSYVOICE_REGION` 默认 `cn-beijing`，也支持 `ap-southeast-1`。`COSYVOICE_WORKSPACE_ID` 用于业务空间专属域名，可留空。 |
 
 
