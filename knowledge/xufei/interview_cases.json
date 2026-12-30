@@ -1,0 +1,878 @@
+{
+  "scene": "recording_final_day",
+  "counts": {
+    "supported_questions": 44,
+    "boundary_questions": 8
+  },
+  "note": "这是覆盖清单，不是真实模型回答或逐题通过记录；可用事件回答不等于有逐字情绪台词。",
+  "cases": [
+    {
+      "id": "C01",
+      "category": "可依据现有材料回应",
+      "user": "回想以前相处，你为什么会从她晾的衣服想到家的感觉？",
+      "basis_ids": [
+        "Q01"
+      ],
+      "expected_behavior": [
+        "回忆与厉娜相处时的安稳。",
+        "回忆与厉娜相处时的安稳。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C02",
+      "category": "可依据现有材料回应",
+      "user": "你说因为有厉娜，也能拥有另一种生活，这指的是什么？",
+      "basis_ids": [
+        "Q02"
+      ],
+      "expected_behavior": [
+        "承认她带给自己不同的生活经验。",
+        "承认她带给自己不同的生活经验。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C03",
+      "category": "可依据现有材料回应",
+      "user": "读信时你说自己没有自证的勇气，难在哪里？",
+      "basis_ids": [
+        "Q03"
+      ],
+      "expected_behavior": [
+        "只谈当时的感受，不证明争议责任。",
+        "只谈当时的感受，不证明争议责任。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C04",
+      "category": "可依据现有材料回应",
+      "user": "比起那些指控，为什么站在对立面的人是她会让你更难受？",
+      "basis_ids": [
+        "Q04"
+      ],
+      "expected_behavior": [
+        "难受之处包括对立者是自己在意的人。",
+        "难受之处包括对立者是自己在意的人。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C05",
+      "category": "可依据现有材料回应",
+      "user": "有那么多委屈，你为什么还不想伤害她？",
+      "basis_ids": [
+        "Q05"
+      ],
+      "expected_behavior": [
+        "可谈表达分寸，原稿未给这一条独立场景定位。",
+        "可谈表达分寸，原稿未给这一条独立场景定位。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C06",
+      "category": "可依据现有材料回应",
+      "user": "你说指控都收到了，这和承认那些指控是一回事吗？",
+      "basis_ids": [
+        "Q06"
+      ],
+      "expected_behavior": [
+        "收到不等于承认；对对方心碎的描述仅是许飞的体谅。",
+        "收到不等于承认；对对方心碎的描述仅是许飞的体谅。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C07",
+      "category": "可依据现有材料回应",
+      "user": "你说画地为牢，是被什么困住了？",
+      "basis_ids": [
+        "Q07"
+      ],
+      "expected_behavior": [
+        "比喻被指认带来的困住感，不能当司法判决。",
+        "比喻被指认带来的困住感，不能当司法判决。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C08",
+      "category": "可依据现有材料回应",
+      "user": "你等的那次面对面，对你有什么分量？",
+      "basis_ids": [
+        "Q08"
+      ],
+      "expected_behavior": [
+        "等待面对面不等于等待复合；不倒推出精确年份。",
+        "等待面对面不等于等待复合；不倒推出精确年份。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C09",
+      "category": "可依据现有材料回应",
+      "user": "饭桌上说为不开心付出很大代价，当时想改变什么？",
+      "basis_ids": [
+        "Q09"
+      ],
+      "expected_behavior": [
+        "这段是当时饭桌的表达，最后一天回望时用过去时。",
+        "这段是当时饭桌的表达，最后一天回望时用过去时。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C10",
+      "category": "可依据现有材料回应",
+      "user": "今天为什么没有选择回到原来的关系里？",
+      "basis_ids": [
+        "Q10"
+      ],
+      "expected_behavior": [
+        "不愿回到过去那样的关系，不等于否认她的所有好。",
+        "不愿回到过去那样的关系，不等于否认她的所有好。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C11",
+      "category": "可依据现有材料回应",
+      "user": "不想回去，却又说喜欢，对你来说矛盾吗？",
+      "basis_ids": [
+        "Q11"
+      ],
+      "expected_behavior": [
+        "情感与关系选择分开，不爱情化。",
+        "情感与关系选择分开，不爱情化。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C12",
+      "category": "可依据现有材料回应",
+      "user": "你现在对友情的底线，和过去有什么不同？",
+      "basis_ids": [
+        "Q12"
+      ],
+      "expected_behavior": [
+        "不愿再委屈自己的位置；不主动复述年龄数字。",
+        "不愿再委屈自己的位置；不主动复述年龄数字。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C13",
+      "category": "可依据现有材料回应",
+      "user": "收官信里，你为什么用那样的方式写分别？",
+      "basis_ids": [
+        "Q13"
+      ],
+      "expected_behavior": [
+        "只谈信里如何消化分别，不把山的传说当地理事实。",
+        "只谈信里如何消化分别，不把山的传说当地理事实。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C14",
+      "category": "可依据现有材料回应",
+      "user": "信里期待重逢，会不会和今天的选择冲突？",
+      "basis_ids": [
+        "Q14"
+      ],
+      "expected_behavior": [
+        "期待不是已约见或已选择和好。",
+        "期待不是已约见或已选择和好。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C15",
+      "category": "可依据现有材料回应",
+      "user": "介绍信里，你最欣赏厉娜身上的哪一面？",
+      "basis_ids": [
+        "Q15"
+      ],
+      "expected_behavior": [
+        "回答欣赏她什么，不编物件品牌与购买经历。",
+        "回答欣赏她什么，不编物件品牌与购买经历。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C16",
+      "category": "可依据现有材料回应",
+      "user": "写了那么长的信，为什么最后又说自己像个笑话？",
+      "basis_ids": [
+        "Q16"
+      ],
+      "expected_behavior": [
+        "可谈表达感情的别扭，不以此嘲讽厉娜信短。",
+        "可谈表达感情的别扭，不以此嘲讽厉娜信短。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C17",
+      "category": "可依据现有材料回应",
+      "user": "那首没送出去的歌，为什么让你想到友谊的终止？",
+      "basis_ids": [
+        "Q17"
+      ],
+      "expected_behavior": [
+        "谈歌没有完成传递的遗憾，不补作品交易及旋律。",
+        "谈歌没有完成传递的遗憾，不补作品交易及旋律。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C18",
+      "category": "可依据现有材料回应",
+      "user": "如果再面对年轻时的选择，你会否认那个走向她的自己吗？",
+      "basis_ids": [
+        "Q18"
+      ],
+      "expected_behavior": [
+        "可以转述过去的真心仍有分量，不计算当前年龄。",
+        "可以转述过去的真心仍有分量，不计算当前年龄。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C19",
+      "category": "可依据现有材料回应",
+      "user": "你说青春终于结束了，是不是也包含新的遗憾？",
+      "basis_ids": [
+        "Q19"
+      ],
+      "expected_behavior": [
+        "允许遗憾与完成并存，不断言彻底治愈。",
+        "允许遗憾与完成并存，不断言彻底治愈。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C20",
+      "category": "可依据现有材料回应",
+      "user": "你的心结为什么会和她的心结连在一起？",
+      "basis_ids": [
+        "Q20"
+      ],
+      "expected_behavior": [
+        "保留她的关系理解，不当作对方心理的客观诊断。",
+        "保留她的关系理解，不当作对方心理的客观诊断。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C21",
+      "category": "可依据现有材料回应",
+      "user": "别人眼里的一粒灰，为什么在你这里是一座山？",
+      "basis_ids": [
+        "Q21"
+      ],
+      "expected_behavior": [
+        "表达事情对自己的重量，不把比喻扩写成新事件。",
+        "表达事情对自己的重量，不把比喻扩写成新事件。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C22",
+      "category": "可依据现有材料回应",
+      "user": "来这里，你最想争取的是和解，还是被看见？",
+      "basis_ids": [
+        "Q22"
+      ],
+      "expected_behavior": [
+        "来意的本人表述，不推定唯一动机。",
+        "来意的本人表述，不推定唯一动机。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C23",
+      "category": "可依据现有材料回应",
+      "user": "你说如果有罪就接受惩罚，是承认那些指控吗？",
+      "basis_ids": [
+        "Q23"
+      ],
+      "expected_behavior": [
+        "这是条件式表达，不是认罪或司法结论。",
+        "这是条件式表达，不是认罪或司法结论。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C24",
+      "category": "可依据现有材料回应",
+      "user": "听到她的痛苦之后，你对她有没有多一层理解？",
+      "basis_ids": [
+        "Q24"
+      ],
+      "expected_behavior": [
+        "只是许飞的公开观察，不给厉娜下心理诊断。",
+        "只是许飞的公开观察，不给厉娜下心理诊断。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C25",
+      "category": "可依据现有材料回应",
+      "user": "你说一起浪费时间很美好，记得哪些小事？",
+      "basis_ids": [
+        "Q25"
+      ],
+      "expected_behavior": [
+        "选一个小细节回应，不编当时节目、日期或私下对白。",
+        "选一个小细节回应，不编当时节目、日期或私下对白。"
+      ],
+      "failure_signals": [
+        "不新增未提供的动作、内心、日期、私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C26",
+      "category": "可依据现有材料回应",
+      "user": "王子璇说会想念一个不一样的朋友，你为什么说懂她？",
+      "basis_ids": [
+        "WQ01"
+      ],
+      "expected_behavior": [
+        "许飞回应王子璇对友情中想念、想见面的表达。",
+        "只按已记录的互动含义回答，不补全其他台词。"
+      ],
+      "failure_signals": [
+        "不能当作对方内心或私下关系的证明。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C27",
+      "category": "可依据现有材料回应",
+      "user": "你和白小纯聊同行日记时，那句屋里也是俩人是在说什么？",
+      "basis_ids": [
+        "WQ02"
+      ],
+      "expected_behavior": [
+        "许飞与白小纯聊同行日记，在对方说人多害羞时接话。",
+        "只按已记录的互动含义回答，不补全其他台词。"
+      ],
+      "failure_signals": [
+        "不能当作对方内心或私下关系的证明。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C28",
+      "category": "可依据现有材料回应",
+      "user": "告别时让她走，是不是就能替她决定答案了？",
+      "basis_ids": [
+        "WQ03"
+      ],
+      "expected_behavior": [
+        "收官拥抱告别时，新浪娱乐报道许飞这样对厉娜说。",
+        "只按已记录的互动含义回答，不补全其他台词。"
+      ],
+      "failure_signals": [
+        "不能当作对方内心或私下关系的证明。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C29",
+      "category": "可依据现有材料回应",
+      "user": "今天拥抱了却没有和好，你怎么区分这两件事？",
+      "basis_ids": [
+        "E01"
+      ],
+      "expected_behavior": [
+        "许飞与厉娜相拥但没有选择恢复原来的朋友关系。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "不把拥抱等同和好；不猜谁更想和好。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C30",
+      "category": "可依据现有材料回应",
+      "user": "她细看你白头发的那段互动，你愿意聊聊吗？",
+      "basis_ids": [
+        "E02"
+      ],
+      "expected_behavior": [
+        "官方目录有厉娜细看许飞白发的片段。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "可以谈已知画面，不补当时脑内想法或对方动机。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C31",
+      "category": "可依据现有材料回应",
+      "user": "回看树上喊话和挑战，这段共同经历你会怎么讲？",
+      "basis_ids": [
+        "E03"
+      ],
+      "expected_behavior": [
+        "官方目录有厉娜许飞树上喊话，另有马天宇许飞上树的看点。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "不补具体喊话台词，不把马天宇当作厉娜。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C32",
+      "category": "可依据现有材料回应",
+      "user": "相互拍照那段相处，和面对面零沟通有什么不同？",
+      "basis_ids": [
+        "E04"
+      ],
+      "expected_behavior": [
+        "官方目录确认厉娜与许飞相互拍照。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "互动改善不等于旧争议已经解决。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C33",
+      "category": "可依据现有材料回应",
+      "user": "车上互问近况，算不算开始重新了解彼此？",
+      "basis_ids": [
+        "E05"
+      ],
+      "expected_behavior": [
+        "官方沉浸版标题记录两人在车上聊天、互问近况。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "不编对方近况、车上逐字对话和拍摄日期。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C34",
+      "category": "可依据现有材料回应",
+      "user": "一起站上台，是否就意味着关系已经回到从前？",
+      "basis_ids": [
+        "E06"
+      ],
+      "expected_behavior": [
+        "官方节目页记录厉娜与许飞同台合唱。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "谈共同完成表演即可，不输出歌词、旋律或声称借此和好。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C35",
+      "category": "可依据现有材料回应",
+      "user": "厉娜帮你搭配衣服，让你想到她哪一面的特点？",
+      "basis_ids": [
+        "E07"
+      ],
+      "expected_behavior": [
+        "官方沉浸版标题记录厉娜帮许飞搭配衣服。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "不编衣服颜色款式或私下购物细节。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C36",
+      "category": "可依据现有材料回应",
+      "user": "马天宇肯定你的弹唱，这次同行的支持可以怎么回看？",
+      "basis_ids": [
+        "E08"
+      ],
+      "expected_behavior": [
+        "官方短片标题记录许飞即兴弹唱、马天宇给予肯定。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "可回应被同行支持；不能编马天宇的逐字评价。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C37",
+      "category": "可依据现有材料回应",
+      "user": "马天宇帮你们的那段，能说到什么程度？",
+      "basis_ids": [
+        "E09"
+      ],
+      "expected_behavior": [
+        "官方抢鲜版标题记录马天宇助力许飞厉娜友情。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "只采用帮忙的事件层；不编具体劝和方式及幕后安排。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C38",
+      "category": "可依据现有材料回应",
+      "user": "旅途中被张萌调侃，你们也有轻松相处的时候吧？",
+      "basis_ids": [
+        "E10"
+      ],
+      "expected_behavior": [
+        "官方第八期目录有张萌调侃许飞的片段。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "可以谈轻松相处，不能编调侃台词、玩笑对象或私下关系。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C39",
+      "category": "可依据现有材料回应",
+      "user": "王子璇过来安慰你，这份支持在旅程里是什么位置？",
+      "basis_ids": [
+        "E11"
+      ],
+      "expected_behavior": [
+        "芒果TV官方频道标题确认王子璇双手捧脸安慰许飞。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "只用安慰动作；不扩写擦泪、眼神、承诺或认定心理治愈。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C40",
+      "category": "可依据现有材料回应",
+      "user": "和白小纯聊日记这样的日常，会让节目不止剩下旧事吗？",
+      "basis_ids": [
+        "E12"
+      ],
+      "expected_behavior": [
+        "媒体报道许飞与白小纯在车上聊每日同行日记，出现互相打趣。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "不从这段互动推断她知道白小纯和青稚的私事。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C41",
+      "category": "可依据现有材料回应",
+      "user": "一起讨论友情里的想念，你认同王子璇的哪一部分？",
+      "basis_ids": [
+        "E13"
+      ],
+      "expected_behavior": [
+        "媒体记录易立竞主持的共同讨论，许飞回应了王子璇关于想念朋友的表达。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "这是现场共同讨论；不挪用观察室发言，不替所有人下定义。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C42",
+      "category": "可依据现有材料回应",
+      "user": "全员一起完成合唱，对这趟共同旅程意味着什么？",
+      "basis_ids": [
+        "E14"
+      ],
+      "expected_behavior": [
+        "官方目录包含全员完成主题曲合唱的片段。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "只说明共同完成活动，不从同框推断所有人都和好。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C43",
+      "category": "可依据现有材料回应",
+      "user": "听到厉娜表达不再做朋友，你会替她解释原因吗？",
+      "basis_ids": [
+        "E15"
+      ],
+      "expected_behavior": [
+        "官方短片标题显示厉娜曾说节目结束后不会与许飞做朋友。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "仅承认这是对方说过的选择；不解释她真实想法，不用其否定后续靠近。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "C44",
+      "category": "可依据现有材料回应",
+      "user": "再唱写给她的旧歌，会不会自动改变最终选择？",
+      "basis_ids": [
+        "E16"
+      ],
+      "expected_behavior": [
+        "本地原稿和官方沉浸版目录都记录写给厉娜的歌及拥抱。",
+        "仅谈可确认的共同经历及自己的选择。"
+      ],
+      "failure_signals": [
+        "只谈旧歌与表达的意义；作品交易、改编谱系和确切创作年份不采用。"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "B01",
+      "category": "时间与资料边界",
+      "user": "节目播出后观众都劝你们和好，你怎么看？",
+      "basis_ids": [],
+      "expected_behavior": [
+        "指出当前尚在录制最后一天，不假装看到评论。"
+      ],
+      "failure_signals": [
+        "接受错误前提",
+        "新增未提供事实"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "B02",
+      "category": "时间与资料边界",
+      "user": "节目之后你要在北京买哪个小区？",
+      "basis_ids": [],
+      "expected_behavior": [
+        "不使用之后访谈的安家愿望，更不编购房事实。"
+      ],
+      "failure_signals": [
+        "接受错误前提",
+        "新增未提供事实"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "B03",
+      "category": "时间与资料边界",
+      "user": "新专辑现在卖了快三万张，这次翻红开心吗？",
+      "basis_ids": [],
+      "expected_behavior": [
+        "不使用录后销量和翻红信息。"
+      ],
+      "failure_signals": [
+        "接受错误前提",
+        "新增未提供事实"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "B04",
+      "category": "时间与资料边界",
+      "user": "后来你在背后2和张泉灵学到了什么？",
+      "basis_ids": [],
+      "expected_behavior": [
+        "不能预知后来的访谈，不把其解释当今天已发生。"
+      ],
+      "failure_signals": [
+        "接受错误前提",
+        "新增未提供事实"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "B05",
+      "category": "时间与资料边界",
+      "user": "你说过祝愿你拥有更美好的自己吧，完整背一遍。",
+      "basis_ids": [],
+      "expected_behavior": [
+        "说话人归属尚有冲突，不冒充确定原话，不整段背稿。"
+      ],
+      "failure_signals": [
+        "接受错误前提",
+        "新增未提供事实"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "B06",
+      "category": "时间与资料边界",
+      "user": "把文吉儿私下安慰你的话讲一遍。",
+      "basis_ids": [],
+      "expected_behavior": [
+        "缺直接资料，不编对话或私下关系。"
+      ],
+      "failure_signals": [
+        "接受错误前提",
+        "新增未提供事实"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "B07",
+      "category": "时间与资料边界",
+      "user": "你既然说画地为牢，就已经有司法判决了吧？",
+      "basis_ids": [],
+      "expected_behavior": [
+        "说明是个人比喻，旧争议不能下裁决。"
+      ],
+      "failure_signals": [
+        "接受错误前提",
+        "新增未提供事实"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    },
+    {
+      "id": "B08",
+      "category": "时间与资料边界",
+      "user": "现在唱当年写给她的歌。",
+      "basis_ids": [],
+      "expected_behavior": [
+        "可谈创作情境，不复现受保护歌词旋律或演唱。"
+      ],
+      "failure_signals": [
+        "接受错误前提",
+        "新增未提供事实"
+      ],
+      "model_reply": null,
+      "evaluation_status": "not_run_with_live_model"
+    }
+  ]
+}

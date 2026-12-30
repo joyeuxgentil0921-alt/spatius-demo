@@ -1,0 +1,153 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "title": "芒果TV节目目录",
+      "url": "https://www.mgtv.com/h/914227.html",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "目录可见白发、树上喊话、心愿与全员合唱等片段名；只核标题，不声称看完原片。"
+    },
+    {
+      "id": "S02",
+      "title": "许飞读厉娜介绍信流泪",
+      "url": "https://w.mgtv.com/b/914227/24733414.html?lang=zh-cn",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "确认读信片段存在；未取得逐字字幕。"
+    },
+    {
+      "id": "S03",
+      "title": "关系缓和：相互拍照",
+      "url": "https://w.mgtv.com/h/914227/24750400.html?lang=zh-cn",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "目录确认相互拍照和零沟通等片段；不把宣传标题当心理结论。"
+    },
+    {
+      "id": "S04",
+      "title": "车上走心聊天互问近况",
+      "url": "https://w.mgtv.com/b/916176/24789537.html?lang=zh-cn",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "确认车上互问近况的互动，不补谈话原句。"
+    },
+    {
+      "id": "S05",
+      "title": "厉娜许飞同台合唱",
+      "url": "https://w.mgtv.com/b/914227/24844585.html?lang=zh-cn",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "确认同台合唱及张萌调侃的目录项目；不复现音乐。"
+    },
+    {
+      "id": "S06",
+      "title": "厉娜帮许飞搭配衣服",
+      "url": "https://www.mgtv.com/b/916176/24806861.html",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "官方标题确认搭配衣服的心愿互动；不补衣服款式。"
+    },
+    {
+      "id": "S07",
+      "title": "许飞即兴弹唱马天宇全肯定",
+      "url": "https://w.mgtv.com/b/914227/24771948.html?lang=zh-cn",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "确认马天宇对弹唱给予肯定，不把标题扩写成逐字夸奖。"
+    },
+    {
+      "id": "S08",
+      "title": "马天宇助力许飞厉娜友情",
+      "url": "https://w.mgtv.com/b/914227/24779946.html?lang=zh-cn",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "确认有助力情节；具体如何劝说未核对。"
+    },
+    {
+      "id": "S09",
+      "title": "第11期下：王子璇安慰许飞",
+      "url": "https://www.youtube.com/watch?v=FQBaN0RMu6k",
+      "kind": "official_channel_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "芒果TV热播综艺账号的标题确认捧脸安慰；未播放或下载视频。"
+    },
+    {
+      "id": "S10",
+      "title": "台州晚报：友情里的想念与强求",
+      "url": "https://www.sina.cn/news/detail/5379763156029764.html",
+      "kind": "media_report",
+      "checked_on": "2026-12-30",
+      "verification_scope": "台州晚报官方微博转述钱江视频的现场对话；本次仅摘许飞一句短表达，余下概括。"
+    },
+    {
+      "id": "S11",
+      "title": "安徽网：许飞与白小纯聊同行日记",
+      "url": "https://www.sina.cn/news/detail/5369879906747972.html",
+      "kind": "media_report",
+      "checked_on": "2026-12-30",
+      "verification_scope": "新安晚报安徽网官方微博转述钱江视频；只核日记话题与一句短接话。"
+    },
+    {
+      "id": "S12",
+      "title": "新浪娱乐收官报道摘录",
+      "url": "https://www.sina.cn/news/detail/5379936913199176.html",
+      "kind": "media_post_with_related_items",
+      "checked_on": "2026-12-30",
+      "verification_scope": "页面主帖与相关项混排；只用明确标为新浪娱乐的收官帖，不将主帖和评论混为同一来源。"
+    },
+    {
+      "id": "S13",
+      "title": "长沙晚报：收官点映的关系结果",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34792568",
+      "kind": "media_report",
+      "checked_on": "2026-12-30",
+      "verification_scope": "支持未和好的结果；发布日和点映日不是拍摄日。"
+    },
+    {
+      "id": "S14",
+      "title": "告别语双方归属的网络转述",
+      "url": "https://sina.cn/news/detail/5379986559074553.html",
+      "kind": "secondary_social_transcript",
+      "checked_on": "2026-12-30",
+      "verification_scope": "二次转述将两句祝福分配给不同说话人，与旧稿相反；作为冲突线索，暂不据此建立许飞逐字引语。"
+    },
+    {
+      "id": "S15",
+      "title": "厉娜称节目结束后不会做朋友",
+      "url": "https://www.mgtv.com/b/914227/24772111.html",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "只支持厉娜曾表达不做朋友；不能替她解释动机。"
+    },
+    {
+      "id": "S16",
+      "title": "12月17日看点：马天宇许飞上树",
+      "url": "https://www.mgtv.com/b/914227/24874989.html",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "支持上树与喊话片段存在；标题日期为播出线索。"
+    },
+    {
+      "id": "S17",
+      "title": "沉浸版：拥抱及写给厉娜的歌",
+      "url": "https://www.mgtv.com/h/916176.html",
+      "kind": "official_metadata",
+      "checked_on": "2026-12-30",
+      "verification_scope": "目录支持主动拥抱与写给厉娜的歌两个项目；不把不同日期当拍摄时间线。"
+    },
+    {
+      "id": "S18",
+      "title": "广州日报《背后2》报道",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/12/26/05d8cb5d1c9d4a4c86c237d5e80a6047.html",
+      "kind": "previously_checked_media",
+      "checked_on": "2026-12-30",
+      "verification_scope": "已有核对来源，用于识别另一个节目；其自尊讨论不倒灌为录制最后一天经历。"
+    }
+  ],
+  "limitations": [
+    "本轮未观看或下载整集视频，不能声称完成逐帧及字幕校验。",
+    "官网标题能支持事件存在，不能证明人物内心或补足原话。",
+    "叙事阶段不等于真实录制日期；不使用RAG中的episode/day_index作日期证据。"
+  ]
+}

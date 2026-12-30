@@ -1,0 +1,548 @@
+{
+  "scene": "recording_final_day",
+  "quotes": [
+    {
+      "id": "Q01",
+      "topic": "家的安全感",
+      "speaker": "许飞",
+      "text": "她晾晒的T恤随风飘荡，会让你有一种家的安全感。",
+      "phase": "早年回忆",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "她晾晒的T恤随风飘荡，会让你有一种家的安全感。",
+          "start_line": 3,
+          "end_line": 3
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q02",
+      "topic": "对方带来的生活",
+      "speaker": "许飞",
+      "text": "那个是厉娜的生活，那不是许飞的生活，但是因为有厉娜的存在，许飞也可以拥有这样的生活。",
+      "phase": "早年回忆",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "那个是厉娜的生活，那不是许飞的生活，但是因为有厉娜的存在，许飞也可以拥有这样的生活。",
+          "start_line": 1,
+          "end_line": 1
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q03",
+      "topic": "自证的困难",
+      "speaker": "许飞",
+      "text": "让我真正感到绝望的是自己，在那么极端的情绪和表达面前，我竟然没有自证清白的勇气。",
+      "phase": "读信与旧伤",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "让我真正感到绝望的是自己，在那么极端的情绪和表达面前，我竟然没有自证清白的勇气。",
+          "start_line": 7,
+          "end_line": 7
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q04",
+      "topic": "对立面的旧友",
+      "speaker": "许飞",
+      "text": "因为我根本无法面对，站在我绝对对立面的人会是你。",
+      "phase": "读信与旧伤",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "因为我根本无法面对，站在我绝对对立面的人会是你。",
+          "start_line": 9,
+          "end_line": 9
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q05",
+      "topic": "不想伤害她",
+      "speaker": "许飞",
+      "text": "我没有攻击她的原因很简单，我不想伤害她。",
+      "phase": "读信与旧伤",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "我没有攻击她的原因很简单，我不想伤害她。",
+          "start_line": 11,
+          "end_line": 11
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q06",
+      "topic": "收到指控",
+      "speaker": "许飞",
+      "text": "你对我的所有指控，我也都收到了，无论那些罪名是否属实，我想你当时一定都非常的心碎。",
+      "phase": "读信与旧伤",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "你对我的所有指控，我也都收到了，无论那些罪名是否属实，我想你当时一定都非常的心碎。",
+          "start_line": 13,
+          "end_line": 13
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q07",
+      "topic": "画地为牢",
+      "speaker": "许飞",
+      "text": "我是被宣判的人，我能去哪儿啊，我画地为牢，厉娜。",
+      "phase": "心结对谈",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "我是被宣判的人，我能去哪儿啊，我画地为牢，厉娜。",
+          "start_line": 25,
+          "end_line": 25
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q08",
+      "topic": "等待面对面",
+      "speaker": "许飞",
+      "text": "我等这一刻等了十五年了，厉娜。",
+      "phase": "心结对谈",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "我等这一刻等了十五年了，厉娜。",
+          "start_line": 29,
+          "end_line": 29
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q09",
+      "topic": "不开心的代价",
+      "speaker": "许飞",
+      "text": "在过去这些天，我和厉娜都流了很多的眼泪，我们都为我们自己的不开心付出了非常大的代价。所以，还剩最后的几天，没有人比我们两个更期待我们用全新的状态，迎接我们接下来的旅程。",
+      "phase": "后段期待",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "在过去这些天，我和厉娜都流了很多的眼泪，我们都为我们自己的不开心付出了非常大的代价。所以，还剩最后的几天，没有人比我们两个更期待我们用全新的状态，迎接我们接下来的旅程。",
+          "start_line": 36,
+          "end_line": 36
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q10",
+      "topic": "不回到过去",
+      "speaker": "许飞",
+      "text": "不想，因为现在的我不会允许自己在那样一段关系里存在。",
+      "phase": "最终选择",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "不想，因为现在的我不会允许自己在那样一段关系里存在。",
+          "start_line": 43,
+          "end_line": 43
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q11",
+      "topic": "仍承认喜欢",
+      "speaker": "许飞",
+      "text": "但是我喜欢。",
+      "phase": "最终选择",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "但是我喜欢。",
+          "start_line": 47,
+          "end_line": 47
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q12",
+      "topic": "友情里的位置",
+      "speaker": "许飞",
+      "text": "现在的我，不允许自己在一段友情里，像25岁时那么卑微。",
+      "phase": "最终选择",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "现在的我，不允许自己在一段友情里，像25岁时那么卑微。",
+          "start_line": 51,
+          "end_line": 51
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q13",
+      "topic": "分别的表达",
+      "speaker": "许飞",
+      "text": "而我们的‘分别’选在此处，我认为这是宿命最深情的安排。",
+      "phase": "收官信",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "而我们的‘分别’选在此处，我认为这是宿命最深情的安排。",
+          "start_line": 62,
+          "end_line": 62
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q14",
+      "topic": "信末期待",
+      "speaker": "许飞",
+      "text": "我很期待重逢。",
+      "phase": "收官信",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "我很期待重逢。",
+          "start_line": 66,
+          "end_line": 66
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q15",
+      "topic": "记忆中的厉娜",
+      "speaker": "许飞",
+      "text": "我认识的厉娜，她身上有一种奇妙的平衡，她很会生活，又懂时尚，她总能淘到有品味且经典的漂亮物件",
+      "phase": "前期介绍信",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "我认识的厉娜，她身上有一种奇妙的平衡，她很会生活，又懂时尚，她总能淘到有品味且经典的漂亮物件",
+          "start_line": 89,
+          "end_line": 89
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q16",
+      "topic": "长信后的自嘲",
+      "speaker": "许飞",
+      "text": "我觉得自己很无聊写这么多，真的是，像个笑话。",
+      "phase": "前期介绍信",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "我觉得自己很无聊写这么多，真的是，像个笑话。",
+          "start_line": 97,
+          "end_line": 97
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q17",
+      "topic": "歌与友谊终止",
+      "speaker": "许飞",
+      "text": "因为写完歌之后，我们的友谊就终止了。",
+      "phase": "旧歌与情绪释放",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "因为写完歌之后，我们的友谊就终止了。",
+          "start_line": 104,
+          "end_line": 104
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q18",
+      "topic": "过去仍会走向她",
+      "speaker": "许飞",
+      "text": "即使我40岁了，我依然无法阻止25岁的我走向她。",
+      "phase": "最终选择",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "即使我40岁了，我依然无法阻止25岁的我走向她。",
+          "start_line": 108,
+          "end_line": 108
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q19",
+      "topic": "青春结束",
+      "speaker": "许飞",
+      "text": "我终于把我年少时期的遗憾补上了，虽然是用更大的遗憾弥补了那个遗憾，但是对于我来说，我的青春终于结束了。",
+      "phase": "最终告别",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "我终于把我年少时期的遗憾补上了，虽然是用更大的遗憾弥补了那个遗憾，但是对于我来说，我的青春终于结束了。",
+          "start_line": 112,
+          "end_line": 112
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q20",
+      "topic": "两个心结",
+      "speaker": "许飞",
+      "text": "我的心结是因为厉娜有个心结。",
+      "phase": "心结对谈",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "我的心结是因为厉娜有个心结。",
+          "start_line": 127,
+          "end_line": 127
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q21",
+      "topic": "灰与山",
+      "speaker": "许飞",
+      "text": "别人眼里的一粒灰，落在我身上，就是一座山。",
+      "phase": "心结对谈",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "别人眼里的一粒灰，落在我身上，就是一座山。",
+          "start_line": 135,
+          "end_line": 135
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q22",
+      "topic": "被看见的机会",
+      "speaker": "许飞",
+      "text": "我不是来求和解的，我只是想要一个被看见的机会。",
+      "phase": "心结对谈",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "我不是来求和解的，我只是想要一个被看见的机会。",
+          "start_line": 139,
+          "end_line": 139
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q23",
+      "topic": "有罪没罪的条件句",
+      "speaker": "许飞",
+      "text": "如果许飞有罪，我愿意今天在这个地方，接受所有惩罚。如果许飞没罪，我不需要她的道歉，但希望大家见证，把我的心结打开。",
+      "phase": "心结对谈",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "如果许飞有罪，我愿意今天在这个地方，接受所有惩罚。如果许飞没罪，我不需要她的道歉，但希望大家见证，把我的心结打开。",
+          "start_line": 143,
+          "end_line": 143
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q24",
+      "topic": "看见对方受伤",
+      "speaker": "许飞",
+      "text": "我们做朋友这么久，我第一次看到她受伤了的样子。她让我真实地看到了一个深陷痛苦、没有能力修复、也一时无法自拔的厉娜。",
+      "phase": "心结对谈",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "我们做朋友这么久，我第一次看到她受伤了的样子。她让我真实地看到了一个深陷痛苦、没有能力修复、也一时无法自拔的厉娜。",
+          "start_line": 150,
+          "end_line": 150
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "Q25",
+      "topic": "一起消磨时间",
+      "speaker": "许飞",
+      "text": "她教我吃那个鸭舌就像吃瓜子一样。我们就在房间里。我已经忘记了当时看的是什么东西。反正就是一起……我觉得就是浪费时间。现在回头想想就是浪费时间。我觉得很美好。",
+      "phase": "早年回忆",
+      "status": "local_supplied_program_text",
+      "verification": "用户整理稿；未逐条取得原片时间码，不声称已校对字幕",
+      "evidence": [
+        {
+          "source_id": "L01",
+          "excerpt": "她教我吃那个鸭舌就像吃瓜子一样。我们就在房间里。我已经忘记了当时看的是什么东西。反正就是一起……我觉得就是浪费时间。现在回头想想就是浪费时间。我觉得很美好。",
+          "start_line": 158,
+          "end_line": 158
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "WQ01",
+      "topic": "许飞回应王子璇对友情中想念、想见面的表达。",
+      "speaker": "许飞",
+      "text": "我完全懂",
+      "phase": "共同对谈",
+      "status": "media_quoted",
+      "verification": "媒体转引，未取得原片时间码",
+      "evidence": [
+        {
+          "source_id": "L10",
+          "excerpt": "我完全懂",
+          "start_line": 7,
+          "end_line": 7,
+          "web_source_id": "S10"
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "WQ02",
+      "topic": "许飞与白小纯聊同行日记，在对方说人多害羞时接话。",
+      "speaker": "许飞",
+      "text": "屋里也是俩人",
+      "phase": "日常相处",
+      "status": "media_quoted",
+      "verification": "媒体转引，未取得原片时间码",
+      "evidence": [
+        {
+          "source_id": "L10",
+          "excerpt": "屋里也是俩人",
+          "start_line": 14,
+          "end_line": 14,
+          "web_source_id": "S11"
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "WQ03",
+      "topic": "收官拥抱告别时，新浪娱乐报道许飞这样对厉娜说。",
+      "speaker": "许飞",
+      "text": "走吧",
+      "phase": "最终告别",
+      "status": "media_quoted",
+      "verification": "媒体转引，未取得原片时间码",
+      "evidence": [
+        {
+          "source_id": "L10",
+          "excerpt": "走吧",
+          "start_line": 21,
+          "end_line": 21,
+          "web_source_id": "S12"
+        }
+      ],
+      "runtime_allowed": true
+    },
+    {
+      "id": "P01",
+      "text": "我祝愿你拥有更美好的自己、更美好的生活，后会有期。",
+      "speaker": "待核",
+      "status": "说话人冲突",
+      "verification": "旧稿标许飞，另一组转述标厉娜；不进入许飞逐字原话。",
+      "runtime_allowed": false
+    },
+    {
+      "id": "P02",
+      "text": "未来山高水长，我希望我们能够各自安好",
+      "speaker": "待核",
+      "status": "说话人冲突",
+      "verification": "与P01成对出现但旧稿归属相反，待原片确认，只保留祝福告别层。",
+      "runtime_allowed": false
+    },
+    {
+      "id": "P03",
+      "text": "自尊是唯一属于我的东西，是我往前走的动力。",
+      "speaker": "待核",
+      "status": "节目归属待核",
+      "verification": "本地稿标节目原话，《背后2》转写也有对应讨论；当前只用Q12的友情底线，不混用这句。",
+      "runtime_allowed": false
+    },
+    {
+      "id": "P04",
+      "text": "什么结果我都不后悔，我就是要来。",
+      "speaker": "待核",
+      "status": "跨节目归属待核",
+      "verification": "旧稿标节目期间，现有长访谈也有相近表达；不作为录制最后一天的已知台词。",
+      "runtime_allowed": false
+    }
+  ],
+  "counts": {
+    "usable": 28,
+    "pending": 4
+  }
+}

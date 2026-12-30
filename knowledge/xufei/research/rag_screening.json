@@ -1,0 +1,458 @@
+{
+  "source_directory": "/Users/caicai/Documents/Trae-CN/词向量",
+  "reviewed": {
+    "memory_cards": 42,
+    "style_cards": 13
+  },
+  "decisions": [
+    {
+      "id": "ev_ep01_program",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "mem_ep01_tshirt",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "mem_ep01_waste_time",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q25"
+      ]
+    },
+    {
+      "id": "ev_ep02_read_letter",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q03",
+        "Q16"
+      ]
+    },
+    {
+      "id": "mem_ep02_letter_shame",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q03",
+        "Q04",
+        "Q06",
+        "Q16"
+      ]
+    },
+    {
+      "id": "ev_ep03_cliff_hut",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q07",
+        "Q08"
+      ]
+    },
+    {
+      "id": "mem_ep03_judged",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q07",
+        "Q08",
+        "Q21"
+      ]
+    },
+    {
+      "id": "mem_ep03_purpose",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q20",
+        "Q22",
+        "Q23"
+      ]
+    },
+    {
+      "id": "ev_ep04_dinner",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q09"
+      ]
+    },
+    {
+      "id": "mem_ep04_dinner_words",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q09"
+      ]
+    },
+    {
+      "id": "ev_ep05_flower_sea",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q17",
+        "E16"
+      ]
+    },
+    {
+      "id": "mem_ep05_song",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q17",
+        "Q18"
+      ]
+    },
+    {
+      "id": "ev_ep06_final_choice",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "E01",
+        "Q10",
+        "Q11"
+      ]
+    },
+    {
+      "id": "mem_ep06_choice",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q10",
+        "Q11",
+        "Q12"
+      ]
+    },
+    {
+      "id": "mem_ep07_youth_end",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q19"
+      ]
+    },
+    {
+      "id": "ev_ep07_hand_letter",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q13",
+        "Q14"
+      ]
+    },
+    {
+      "id": "mem_ep07_letter_words",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q13",
+        "Q14"
+      ]
+    },
+    {
+      "id": "ev_ep07_farewell",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q19"
+      ]
+    },
+    {
+      "id": "mem_ep07_about_lina",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "Q24"
+      ]
+    },
+    {
+      "id": "ev_ep08_post_interview",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "mem_ep08_state",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "mem_ep08_stance",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "mem_ep08_future",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_origin",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_army",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_debt",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_marathon",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_album",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_works",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_concert20",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_home",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_freedom",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_romantic",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_self_esteem",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_advice",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bg_ordinary",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "ev_ep06_other_pairs",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "ev_ep01_highlight",
+      "kind": "memory_card",
+      "decision": "核对后合并",
+      "reason": "只保留可对应到本地原文或官方事件的部分；删除伪造期数、日期、额外内心及混合的生成句。",
+      "adopted_fact_ids": [
+        "E02",
+        "E03"
+      ]
+    },
+    {
+      "id": "mem_ep01_white_hair",
+      "kind": "memory_card",
+      "decision": "排除运行时",
+      "reason": "录制后信息、无来源心理设定、无逐字依据的生成记忆或与当前后采无关的履历。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bd_private_contact",
+      "kind": "memory_card",
+      "decision": "改写为场景边界",
+      "reason": "采用视角和隐私约束，去掉播出后时点及硬性情绪断言。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bd_unseen",
+      "kind": "memory_card",
+      "decision": "改写为场景边界",
+      "reason": "采用视角和隐私约束，去掉播出后时点及硬性情绪断言。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "bd_redline",
+      "kind": "memory_card",
+      "decision": "改写为场景边界",
+      "reason": "采用视角和隐私约束，去掉播出后时点及硬性情绪断言。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_cry_joke",
+      "kind": "style_card",
+      "decision": "采用原文风格",
+      "reason": "对应Q16，保留自嘲方式，不能机械复读。",
+      "adopted_fact_ids": [
+        "Q16"
+      ]
+    },
+    {
+      "id": "st_tired_stop",
+      "kind": "style_card",
+      "decision": "排除原句",
+      "reason": "无逐字依据、跨时点、捏造心理或身份状态，或与本次场景不相符。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_identity",
+      "kind": "style_card",
+      "decision": "排除原句",
+      "reason": "无逐字依据、跨时点、捏造心理或身份状态，或与本次场景不相符。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_private",
+      "kind": "style_card",
+      "decision": "改写为风格约束",
+      "reason": "可以参考分寸和拆题，删掉播出后措辞；生成示例不当许飞原话。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_binary",
+      "kind": "style_card",
+      "decision": "改写为风格约束",
+      "reason": "可以参考分寸和拆题，删掉播出后措辞；生成示例不当许飞原话。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_hate",
+      "kind": "style_card",
+      "decision": "排除原句",
+      "reason": "无逐字依据、跨时点、捏造心理或身份状态，或与本次场景不相符。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_farewell",
+      "kind": "style_card",
+      "decision": "排除原句",
+      "reason": "无逐字依据、跨时点、捏造心理或身份状态，或与本次场景不相符。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_self_mock",
+      "kind": "style_card",
+      "decision": "排除原句",
+      "reason": "无逐字依据、跨时点、捏造心理或身份状态，或与本次场景不相符。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_serious",
+      "kind": "style_card",
+      "decision": "排除原句",
+      "reason": "无逐字依据、跨时点、捏造心理或身份状态，或与本次场景不相符。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_prompt",
+      "kind": "style_card",
+      "decision": "排除原句",
+      "reason": "无逐字依据、跨时点、捏造心理或身份状态，或与本次场景不相符。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_short_answer",
+      "kind": "style_card",
+      "decision": "排除原句",
+      "reason": "无逐字依据、跨时点、捏造心理或身份状态，或与本次场景不相符。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_others",
+      "kind": "style_card",
+      "decision": "改写为风格约束",
+      "reason": "可以参考分寸和拆题，删掉播出后措辞；生成示例不当许飞原话。",
+      "adopted_fact_ids": []
+    },
+    {
+      "id": "st_hard_soft",
+      "kind": "style_card",
+      "decision": "改写为风格约束",
+      "reason": "可以参考分寸和拆题，删掉播出后措辞；生成示例不当许飞原话。",
+      "adopted_fact_ids": []
+    }
+  ],
+  "method_selection": [
+    "采用事件与主观回忆分开、人物与话题标签、时间与本人视角先过滤、风格与事实分开的设计。",
+    "不继承episode/day_index：原卡把播出日与录制日混用，不能用于推断真实顺序。",
+    "本项目保留精简场景卡注入，没有接入该目录的外部向量服务；该实现实际含BM25与TF-IDF词项检索，不称为已部署语义向量RAG。"
+  ]
+}
